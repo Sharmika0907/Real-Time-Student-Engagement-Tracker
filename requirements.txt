@@ -1,0 +1,8 @@
+opencv-python
+dlib
+imutils
+numpy
+keras
+tensorflow
+scikit-learn
+matplotlib
